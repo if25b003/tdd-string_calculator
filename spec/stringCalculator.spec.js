@@ -23,3 +23,7 @@ test('three numbers comma separated returns their sum', () => {
 test('four numbers comma separated returns their sum', () => {
   expect(add('1,5,27,45')).toBe(78);
 });
+
+test('five numbers comma separated returns their sum', () => {
+  expect(add('1,10,100,1000,10000')).toBe(11111);
+});
