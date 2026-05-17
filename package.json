@@ -1,0 +1,14 @@
+{
+  "name": "string-calculator",
+  "version": "1.0.0",
+  "description": "String Calculator kata implemented with strict TDD using Jest",
+  "scripts": {
+    "test": "jest"
+  },
+  "jest": {
+    "testMatch": ["**/spec/**/*.spec.js"]
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
