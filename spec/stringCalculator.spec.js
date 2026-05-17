@@ -15,3 +15,7 @@ test('two numbers comma separated returns their sum', () => {
 test('two larger numbers comma separated returns their sum', () => {
   expect(add('1,27')).toBe(28);
 });
+
+test('three numbers comma separated returns their sum', () => {
+  expect(add('15,17,21')).toBe(53);
+});
