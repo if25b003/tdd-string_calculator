@@ -7,3 +7,7 @@ test('empty string returns 0', () => {
 test('single number returns that number', () => {
   expect(add('1')).toBe(1);
 });
+
+test('two numbers comma separated returns their sum', () => {
+  expect(add('1,2')).toBe(3);
+});
