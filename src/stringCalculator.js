@@ -1,8 +1,11 @@
 function add(numbers) {
   if (numbers === '') return 0;
   var parts = numbers.split(',');
-  if (parts.length === 1) return parseInt(parts[0]);
-  return parseInt(parts[0]) + parseInt(parts[1]);
+  var total = 0;
+  for (var i = 0; i < parts.length; i++) {
+    total += parseInt(parts[i]);
+  }
+  return total;
 }
 
 module.exports = { add };
